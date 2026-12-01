@@ -17,7 +17,7 @@ body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 .field { margin-bottom: 18px; }
 .field label { display: block; font-weight: 600; margin-bottom: 6px; }
 .field input { width: 100%; padding: 10px 12px; font-size: 1rem; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #fff; }
-.field input:focus-visible { outline: 3px solid #7cc4c4; outline-offset: 1px; border-color: var(--teal); }
+.field input:focus-visible { outline: 3px solid #b3261e; outline-offset: 1px; border-color: var(--teal); }
 .field input[aria-invalid="true"] { border-color: var(--error); }
 .msg { margin: 6px 0 0; font-size: 0.85rem; color: var(--muted); min-height: 1.2em; }
 .msg.error { color: var(--error); }
