@@ -23,5 +23,5 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
-      - id: deploymentv
+      - id: deployment
         uses: actions/deploy-pages@v4
