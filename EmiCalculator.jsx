@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
 import { calculateEmi, validateField, LIMITS } from "./emi.js";
 
 const inr = (n) =>
